@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://srauha.github.io/srauha/sitemap.txt
